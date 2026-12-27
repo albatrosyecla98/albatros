@@ -1,6 +1,6 @@
 // Guarda la app en el móvil para usarla sin internet.
 // Al publicar una versión nueva hay que cambiar este número y subir TODOS los archivos.
-const VERSION = '1.3';
+const VERSION = '1.4';
 const CACHE = 'albatros-' + VERSION;
 const FILES = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 
